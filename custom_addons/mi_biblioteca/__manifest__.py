@@ -8,6 +8,9 @@
 # pon aquí tu nombre 
 'license': 'LGPL-3',             
 'depends': ['base'],             
-'data': ['security/ir.model.access.csv', 'views/libro_views.xml'],                      
+'data': ['security/ir.model.access.csv', 
+'data/tema_data.xml', 
+'views/libro_views.xml', 
+'views/tema_views.xml',],                      
 'application': True,             
 }
