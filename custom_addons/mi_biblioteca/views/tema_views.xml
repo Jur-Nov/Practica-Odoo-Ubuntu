@@ -22,5 +22,8 @@
               parent="menu_biblioteca" sequence="90"/> 
     <menuitem id="menu_temas" name="Temas" 
               parent="menu_configuracion" action="tema_action" sequence="10"/> 
+    <menuitem id="menu_configuracion" name="Configuración" 
+              parent="menu_biblioteca" sequence="90" 
+              groups="group_bibliotecario"/> 
   
 </odoo> 

@@ -56,6 +56,7 @@
         <field name="name">Libros</field> 
         <field name="res_model">biblioteca.libro</field> 
         <field name="view_mode">list,form</field> 
+        <field name="context">{'search_default_filtro_prestados': 1}</field>
     </record> 
   
     <!-- MENÚS --> 
